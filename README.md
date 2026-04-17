@@ -10,4 +10,10 @@ Goal: demonstrate data visualization skills and identify species differences.
 1. Create virtual environment
 2. `pip install -r requirements.txt`
 3. Launch Jupyter and run `iris_analysis.ipynb`
+## Author
+- **Name:** Your Name
+- **GitHub:** [github.com/yourusername](https://github.com/majidalimajid561)
+- **Email:** majid.official561@gmail.com.com
 
+## License
+This project is licensed under the MIT License – see the [LICENSE](LICENSE) file for details.
